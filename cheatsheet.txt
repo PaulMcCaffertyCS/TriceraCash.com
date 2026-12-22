@@ -1,0 +1,7 @@
+**START SERVER**
+- vite
+- npx vite
+- npm run dev (this runs vite)
+
+# CSS Styling
+box-shadow: {xOffsetPx}px {yOffsetPx}px {spread}px {radius}px {color};
