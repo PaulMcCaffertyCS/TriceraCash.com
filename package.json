@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && copy CNAME docs\\CNAME && copy dist/index.html dist/404.html",
+    "build": "tsc -b && vite build && cp CNAME docs\\CNAME && cp dist/index.html dist/404.html",
+    "build-windows": "tsc -b && vite build && copy CNAME docs\\CNAME && copy dist/index.html dist/404.html",
     "lint": "eslint .",
     "preview": "vite preview"
   },
